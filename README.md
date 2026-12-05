@@ -1,13 +1,11 @@
 ### Hola! 
-Bienvenido a mi perfil de GitHub. Aquí encontrarás repositorios relacionados con proyectos de la universidad.  
+Bienvenido a mi perfil de GitHub.    
 
 Actualmente estoy estudiando **Ingeniería Informática** en la **Universidad de Santiago de Compostela (USC)**.
 
+Utilizo este perfil como nube personal para algunas asignaturas y algún otro proyecto.   
 Nada de esto está revisado ni corregido, puede contener errores y se debe usar sólo como referencias.  
-Utilizo este perfil por si a alguien le ayuda y que también me sirva como nube personal.  
-No guardo todo el material de todas las asignaturas, solo proyectos "grandes" de código o cosas que me parecen interesantes (no ejercicios en libreta o ejercicios pequeños de programar).  
 
-Mientras vaya recuperando más prácticas iré creando repos de las asignaturas que quedan. 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/cesped13/cesped13/blob/output/github-snake-dark.svg" />
@@ -30,7 +28,12 @@ _________________________________
 #### Segundo cuatri
 [DAW](https://github.com/cesped13/DAW)&nbsp;&nbsp;&nbsp;&nbsp;[COMPILADORES](https://github.com/cesped13/COMPILADORES)&nbsp;&nbsp;&nbsp;&nbsp;[CIBERSEG](https://github.com/cesped13/CIBERSEG)
 <br>
-_________________________________  
+________________________________________  
+## Cuarto  
+#### Primer cuatri  
+[FSP](https://github.com/cesped13/FSP)&nbsp;&nbsp;&nbsp;&nbsp;[CERA](https://github.com/cesped13/CERA)&nbsp;&nbsp;&nbsp;&nbsp;[ENCO](https://github.com/cesped13/ENCO)&nbsp;&nbsp;&nbsp;&nbsp;[IPO](https://github.com/cesped13/IPO)&nbsp;&nbsp;&nbsp;&nbsp;[SI](https://github.com/cesped13/SI)
+<br>
+__________________________  
 ## Otros Proyectos  
 #### Impacthon ETSE 2026  
 [NoMo](https://github.com/cesped13/impacthon-NoMo)
